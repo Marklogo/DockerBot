@@ -1,0 +1,17 @@
+# git
+.git
+.gitignore
+
+# dev
+.vscode
+__debug_bin*
+
+# binarios
+dockerbot
+
+# logs
+*.log
+
+# sensible
+conf/users.json
+.env
